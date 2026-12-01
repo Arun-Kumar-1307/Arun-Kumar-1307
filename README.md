@@ -5,7 +5,7 @@ I'm passionate about coding and cybersecurity
 
 - 👨‍💻 Portfolio [https://arunkumar.in/](https://arunkumaar.in)
 
-- 📄 Know about my experiences [https://arunkumar.in/images/pdf/ARUN%20KUMAR%20resume.pdf](https://arunkumaar.in/images/pdf/ARUN%20KUMAR%20resume.pdf)
+- 📄 Know about my experiences [https://arunkumar.in/images/pdf/ARUN%20KUMAR%20resume.pdf](https://arunkumaar.in/pdfs/ARUN%20KUMAR%20resume.pdf)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/iam_._ak_._/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arun-kumar-s-snsinstitutions/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/32143507) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arunkumar132004@gmail.com) 
